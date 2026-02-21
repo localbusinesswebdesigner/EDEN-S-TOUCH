@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <meta name="description" content="EDEN’S TOUCH is a modern nail and beauty salon in Pretoria North. We offer precision manicures, waxing, massages, and facials in a welcoming, calm environment. Book your appointment today!">  
+  <meta name="keywords" content="EDEN’S TOUCH, nail salon, beauty salon, Pretoria North, manicures, pedicures, waxing, massages, facials">
+  <meta name="author" content="EDEN’S TOUCH">
+  <meta name="theme-color" content="#f5f3f0">
+  <meta property="og:title" content="EDEN’S TOUCH · nail + beauty">
+  <meta property="og:description" content="EDEN’S TOUCH is a modern nail and beauty salon in Pretoria North. We offer precision manicures, waxing, massages, and facials in a welcoming, calm environment. Book your appointment today!">
+  <meta property="og:image" content="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/f2/57/a1/private-spa-room.jpg?w=1200&h=-1&s=1">
+  <meta property="og:url" content="https://edens-touch-salon.com">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  <meta name="bingbot" content="index, follow">
+  <meta name="yandex" content="index, follow">
+  <meta property="og:type" content="website">
+  <title>EDEN’S TOUCH · nail + beauty</title>
+  <!-- Inter font – clean, modern -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- RESET & BASE (mobile first) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f5f3f0;
+      color: #111;
+      line-height: 1.4;
+      padding-bottom: 80px; /* space for fixed bottom nav */
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ----- FIXED BOTTOM NAV (NIKE STYLE) ----- */
+    nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.02);
+      z-index: 1000;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.3rem;
+      letter-spacing: -0.02em;
+      color: #1e1e1e;
+    }
+
+    .logo span {
+      color: #a7714c;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      font-weight: 500;
+      font-size: 0.9rem;
+      padding: 6px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #4b4b4b;
+      transition: color 0.15s;
+    }
+
+    nav ul li a i {
+      font-size: 1.3rem;
+      margin-bottom: 2px;
+    }
+
+    nav ul li a span {
+      font-size: 0.7rem;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #a7714c;
+    }
+
+    /* ----- HERO (MINIMAL, FULL-WIDTH) ----- */
+    .hero {
+      background: linear-gradient(0deg, rgba(0,0,0,0.2), rgba(0,0,0,0.1)), 
+                  url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/f2/57/a1/private-spa-room.jpg?w=1200&h=-1&s=1') center/cover no-repeat;
+      min-height: 80vh;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-start;
+      color: white;
+      padding: 2rem 1.2rem 3rem 1.2rem;
+    }
+
+    .hero-content {
+      max-width: 500px;
+    }
+
+    .hero h1 {
+      font-weight: 700;
+      font-size: 2.8rem;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .hero p {
+      font-size: 1rem;
+      font-weight: 400;
+      margin-bottom: 1.5rem;
+      opacity: 0.9;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #25D366;
+      color: white;
+      font-weight: 600;
+      padding: 0.9rem 2rem;
+      border-radius: 40px;
+      font-size: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: 0.2s ease;
+      border: none;
+    }
+
+    .btn-wa:hover {
+      background: #20b859;
+      transform: scale(1.02);
+    }
+
+    /* ----- SECTIONS ----- */
+    .section {
+      padding: 2.5rem 1.2rem;
+    }
+
+    .section-title {
+      font-weight: 700;
+      font-size: 1.8rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.2rem;
+      color: #1a1a1a;
+    }
+
+    /* about – clean minimal card */
+    .about p {
+      font-size: 1rem;
+      color: #2e2e2e;
+      background: #ffffffd9;
+      backdrop-filter: blur(4px);
+      padding: 1.6rem;
+      border-radius: 24px;
+      line-height: 1.5;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+      border: 1px solid rgba(0,0,0,0.02);
+    }
+
+    /* ----- SERVICE CATEGORIES (BOLD) ----- */
+    .service-category {
+      font-weight: 700;
+      font-size: 1.5rem;
+      margin: 2rem 0 1rem 0;
+      color: #1e1e1e;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .service-category i {
+      color: #a7714c;
+      font-size: 1.6rem;
+    }
+
+    /* ***** DOUBLE COLUMN GRID ON MOBILE (exactly what you requested) ***** */
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;  /* two equal columns on mobile */
+      gap: 0.8rem;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.02), 0 0 0 1px rgba(0,0,0,0.02);
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+
+    .service-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;  /* classic square-ish, works well in two columns */
+      object-fit: cover;
+      background: #eae3db;
+    }
+
+    .service-info {
+      padding: 0.75rem 0.8rem 1rem;
+    }
+
+    .service-name {
+      font-weight: 700;
+      font-size: 1rem;       /* slightly smaller for two columns */
+      margin-bottom: 0.2rem;
+      color: #1e1e1e;
+      text-transform: capitalize;
+      line-height: 1.3;
+    }
+
+    .service-detail {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;    /* compact */
+    }
+
+    .duration {
+      color: #777;
+      font-weight: 400;
+    }
+
+    .price {
+      font-weight: 700;
+      color: #a7714c;
+      background: #f6eeea;
+      padding: 0.2rem 0.7rem;
+      border-radius: 40px;
+      font-size: 0.9rem;
+    }
+
+    /* ----- MAP SECTION ----- */
+    .map-section {
+      background: #eae3db;
+      padding: 2.5rem 1.2rem;
+    }
+
+    .map-container {
+      max-width: 100%;
+    }
+
+    .map-title {
+      font-weight: 700;
+      font-size: 1.8rem;
+      margin-bottom: 0.2rem;
+      color: #1a1a1a;
+    }
+
+    .map-sub {
+      color: #3b3b3b;
+      margin-bottom: 1.2rem;
+      font-size: 1rem;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 220px;
+      border: 0;
+      border-radius: 24px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+    }
+
+    .map-note {
+      margin-top: 0.8rem;
+      color: #3b3b3b;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ----- CONTACT BAR ----- */
+    .contact-bar {
+      background: #ffffffd9;
+      backdrop-filter: blur(8px);
+      color: #222;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1rem;
+      border-top: 1px solid rgba(0,0,0,0.03);
+      border-bottom: 1px solid rgba(0,0,0,0.03);
+    }
+
+    .contact-bar a {
+      font-weight: 700;
+      color: #1e6b47;
+    }
+
+    /* floating whatsapp */
+    .wa-float {
+      position: fixed;
+      bottom: 90px;   /* above bottom nav */
+      right: 16px;
+      background: #25D366;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+      z-index: 99;
+      color: white;
+      font-size: 1.8rem;
+      transition: 0.2s;
+    }
+
+    .wa-float:hover {
+      background: #20b859;
+      transform: scale(1.05);
+    }
+
+    /* ----- FOOTER ----- */
+    footer {
+      background: #eae3db;
+      padding: 1.8rem 1.2rem;
+      text-align: center;
+      color: #3a3a3a;
+      font-size: 0.9rem;
+    }
+
+    .credit-link {
+      margin-top: 0.5rem;
+    }
+
+    .credit-link a {
+      color: #0b5e8a;
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ----- TABLET / DESKTOP UPGRADE (PROGRESSIVE) ----- */
+    @media (min-width: 700px) {
+      body {
+        padding-bottom: 0;
+      }
+
+      /* move nav to top */
+      nav {
+        position: sticky;
+        top: 0;
+        bottom: auto;
+        background: white;
+        backdrop-filter: none;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.02);
+        padding: 1rem 5%;
+        border-top: none;
+      }
+
+      nav ul {
+        gap: 2rem;
+      }
+
+      nav ul li a {
+        flex-direction: row;
+        gap: 6px;
+        font-size: 1rem;
+      }
+
+      nav ul li a i {
+        font-size: 1.2rem;
+        margin-bottom: 0;
+      }
+
+      nav ul li a span {
+        font-size: 0.95rem;
+      }
+
+      .hero {
+        min-height: 80vh;
+        padding: 4rem 5%;
+        align-items: center;
+      }
+
+      .hero h1 {
+        font-size: 4rem;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+      }
+
+      .section {
+        padding: 4rem 5%;
+        max-width: 1300px;
+        margin: 0 auto;
+      }
+
+      /* on tablet: 3 columns, desktop: 4 columns */
+      .service-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+
+      .service-name {
+        font-size: 1.1rem;
+      }
+
+      .service-detail {
+        font-size: 0.95rem;
+      }
+
+      .map-section {
+        padding: 4rem 5%;
+      }
+
+      .map-frame {
+        height: 300px;
+      }
+
+      .wa-float {
+        bottom: 30px;
+        right: 30px;
+        width: 58px;
+        height: 58px;
+        font-size: 2rem;
+      }
+    }
+
+    @media (min-width: 1100px) {
+      .service-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* tiny phones */
+    @media (max-width: 380px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      nav ul {
+        gap: 12px;
+      }
+      .service-name {
+        font-size: 0.9rem;
+      }
+      .price {
+        font-size: 0.8rem;
+        padding: 0.15rem 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- BOTTOM NAV (mobile) / TOP NAV (desktop) – NIKE INSPIRED -->
+<nav>
+  <div class="logo">EDEN’S <span>TOUCH</span></div>
+  <ul>
+    <li><a href="#about"><i class="fa-regular fa-user"></i><span>About</span></a></li>
+    <li><a href="#services"><i class="fa-regular fa-clipboard"></i><span>Services</span></a></li>
+    <li><a href="#map-section"><i class="fa-regular fa-map"></i><span>Map</span></a></li>
+    <li><a href="#contact-bar"><i class="fa-regular fa-message"></i><span>Contact</span></a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>EDEN’S TOUCH</h1>
+    <p>Nails · Waxing · Massage · Facials · Pretoria North</p>
+    <a href="https://wa.me/27660193620" class="btn-wa" target="_blank">
+      <i class="fab fa-whatsapp"></i> BOOK NOW
+    </a>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <h2 class="section-title">About</h2>
+  <p>Modern, welcoming studio in Ninapark. Precision nail care, waxing, deep massage, and revitalising facials. Every visit feels personal and calm.</p>
+</section>
+
+<!-- SERVICES – DOUBLE COLUMN ON MOBILE, MORE ON TABLET/DESKTOP -->
+<section class="section" id="services">
+  <h2 class="section-title">Services & prices</h2>
+
+  <!-- NAILS -->
+  <div class="service-category"><i class="fas fa-hand-sparkles"></i> Nails</div>
+  <div class="service-grid">
+    <div class="service-card"><img class="service-img" src="https://i0.wp.com/un-ruly.com/wp-content/uploads/2022/06/short_nails_black_girls_french_tip_kate-1.jpg?resize=564%2C647&ssl=1" alt="manicure" loading="lazy"><div class="service-info"><div class="service-name">Basic Manicure</div><div class="service-detail"><span class="duration">45min</span><span class="price">R250</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://www.byrdie.com/thmb/cQGVWJTzCFZuWQ-3vd2q0G29Dlo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/quietluxurynailssocial-0792bafbf31143ce9bd3f60dcd65031c.png" alt="exclusive manicure" loading="lazy"><div class="service-info"><div class="service-name">Exclusive Manicure</div><div class="service-detail"><span class="duration">60min</span><span class="price">R300</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://media.istockphoto.com/id/1454729477/photo/african-american-nail-salon.jpg?s=612x612&w=0&k=20&c=JpSfW6kXHXc3lAf7HYrh2cpi2e3sRHTxoS4Im884qIM=" alt="gel polish manicure" loading="lazy"><div class="service-info"><div class="service-name"></div><div class="service-detail"><span class="duration">70min</span><span class="price">R330</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://i.pinimg.com/564x/36/f6/56/36f656383d4c670c32fcb01c67cb6f0a.jpg" alt="basic pedicure" loading="lazy"><div class="service-info"><div class="service-name">Basic Pedicure</div><div class="service-detail"><span class="duration">45min</span><span class="price">R300</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://purespauk.com/cdn/shop/products/pure-spa-uk-luxury-pedicure.png?v=1768999652&width=900" alt="exclusive pedicure" loading="lazy"><div class="service-info"><div class="service-name">Exclusive Pedicure</div><div class="service-detail"><span class="duration">60min</span><span class="price">R350</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://www.thelist.com/img/gallery/why-you-should-think-twice-before-putting-gel-polish-on-your-toes/intro-1682004826.jpg" alt="gel polish pedicure" loading="lazy"><div class="service-info"><div class="service-name">Gel Polish Pedicure</div><div class="service-detail"><span class="duration">70min</span><span class="price">R430</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://turnbeautiful.co.uk/wp-content/uploads/2022/10/Elim-MediHeel-Intense-Night-Repair-Socks.jpg" alt="medi heel" loading="lazy"><div class="service-info"><div class="service-name">Medi-Heel</div><div class="service-detail"><span class="duration">30min</span><span class="price">R260</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://www.revivewellnessspasa.co.za/wp-content/uploads/2020/02/WEBSITE-IMAGES-SQUARE-28.png" alt="overlay fill" loading="lazy"><div class="service-info"><div class="service-name">Gel Polish Overlay/Fill</div><div class="service-detail"><span class="duration">60min</span><span class="price">R250</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://cdn.mos.cms.futurecdn.net/Cxjet3BoArr3L87sJ89QJB.jpg" alt="cuticle buff" loading="lazy"><div class="service-info"><div class="service-name">Cuticle Buff & Paint</div><div class="service-detail"><span class="duration">30min</span><span class="price">R150</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0lz_eZD4nrOrCTgVXcOzC0KSKWBRa71rBUA&s" alt="add tips" loading="lazy"><div class="service-info"><div class="service-name">Add On Tips</div><div class="service-detail"><span class="duration">20min</span><span class="price">R50</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSruqIGm8d8W6bcaxMgWRp-IKZ7x5trMojzcQ&s" alt="add acrylic" loading="lazy"><div class="service-info"><div class="service-name">Add On Acrylic</div><div class="service-detail"><span class="duration">30min</span><span class="price">R100</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://www.verywellhealth.com/thmb/nasP8um1sOa4gij7onttOpGVz80=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1177018385-75ce084ef67c4cdc9dab78c790d2ba50.jpg" alt="paraffin dip" loading="lazy"><div class="service-info"><div class="service-name">Paraffin Dip Hands/Feet</div><div class="service-detail"><span class="duration">15min</span><span class="price">R50</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://media.post.rvohealth.io/wp-content/uploads/sites/2/2022/06/GRT-soaking-nails-1296x728-header.jpg" alt="soak off gel" loading="lazy"><div class="service-info"><div class="service-name">Soak Off Gel</div><div class="service-detail"><span class="duration">20min</span><span class="price">R20</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://www.styleseat.com/blog/wp-content/uploads/2023/03/how-much-does-it-cost-to-get-acrylic-nails-off-hero-1-scaled-1-1140x850.webp" alt="soak off acrylic" loading="lazy"><div class="service-info"><div class="service-name">Soak Off Acrylic</div><div class="service-detail"><span class="duration">30min</span><span class="price">R50</span></div></div></div>
+  </div>
+
+  <!-- WAXING -->
+  <div class="service-category"><i class="fas fa-fire"></i> Waxing</div>
+  <div class="service-grid">
+    <div class="service-card"><img class="service-img" src="https://t4.ftcdn.net/jpg/08/39/62/07/360_F_839620789_xupJBPcDg9XuCt37Xdu0SERwrozzuCq8.jpg" alt="full leg wax" loading="lazy"><div class="service-info"><div class="service-name">Full Leg Wax</div><div class="service-detail"><span class="duration">60min</span><span class="price">R200</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://sumansalon.in/wp-content/uploads/2024/02/1503_WTC_MG_4950-1024x683-optimized-1.jpg.webp" alt="half leg wax" loading="lazy"><div class="service-info"><div class="service-name">Half Leg Wax</div><div class="service-detail"><span class="duration">30min</span><span class="price">R100</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://thumbs.dreamstime.com/b/waxing-close-up-beautician-spa-center-50746712.jpg" alt="arm wax" loading="lazy"><div class="service-info"><div class="service-name">Arm Wax</div><div class="service-detail"><span class="duration">30min</span><span class="price">R200</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://www.flawlessskintampa.com/wp-content/uploads/2023/02/bigstock-Beautician-Is-Removing-Hair-Fr-460102147-2.jpg" alt="underarm wax" loading="lazy"><div class="service-info"><div class="service-name">Under Arm Wax</div><div class="service-detail"><span class="duration">20min</span><span class="price">R100</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://www.byrdie.com/thmb/SlgISykcnzfpOuS7ThKkrMw9Nzw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/2769282-ae071f0002bd47f382b169c0fb472b63.jpg" alt="bikini wax" loading="lazy"><div class="service-info"><div class="service-name">Bikini Wax</div><div class="service-detail"><span class="duration">30min</span><span class="price">R250</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://media.istockphoto.com/id/538408431/photo/eyebrows-depilation-with-wax-comb.jpg?s=612x612&w=0&k=20&c=mJ7bdhTaqsBDAVK64j1iHlhgy8gzP3Eo5amGqmx6cH8=" alt="full face wax" loading="lazy"><div class="service-info"><div class="service-name">Full Face Wax</div><div class="service-detail"><span class="duration">20min</span><span class="price">R250</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://atlanticbeachmedspa.com/wp-content/uploads/2023/02/Man-gets-face-waxing.jpg" alt="lip brow chin" loading="lazy"><div class="service-info"><div class="service-name">Lip/Brow/Chin/Cheeks/Ears/Nose</div><div class="service-detail"><span class="duration">10min</span><span class="price">R100</span></div></div></div>
+  </div>
+
+  <!-- MASSAGES -->
+  <div class="service-category"><i class="fas fa-spa"></i> Massages</div>
+  <div class="service-grid">
+    <div class="service-card"><img class="service-img" src="https://photos.peopleimages.com/picture/202302/2648975-black-woman-smile-and-back-massage-at-spa-in-relax-for-physical-therapy-zen-or-stress-relief-at-resort.-happy-african-american-female-smiling-relaxing-for-healthy-wellness-body-care-or-treatment-zoom_90.jpg" alt="full body 90" loading="lazy"><div class="service-info"><div class="service-name">Full Body Massage (90min)</div><div class="service-detail"><span class="duration">90min</span><span class="price">R600</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://img.freepik.com/premium-photo/smiling-young-black-woman-enjoying-relaxing-back-massage-beauty-salon_274689-18294.jpg" alt="full body 60" loading="lazy"><div class="service-info"><div class="service-name">Full Body Massage (60min)</div><div class="service-detail"><span class="duration">60min</span><span class="price">R400</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://lavanadeluxespa.co.za/wp-content/uploads/2016/08/shoulder-massage-back-massage-neck-massage-1.jpeg" alt="back neck shoulder" loading="lazy"><div class="service-info"><div class="service-name">Back Neck & Shoulder Massage</div><div class="service-detail"><span class="duration">45min</span><span class="price">R300</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://www.sakura-spa.ch/wp-content/uploads/MASSAGE-FUSSMASSAGE_AdobeStock_349291893-1024x683.jpeg" alt="foot lower leg" loading="lazy"><div class="service-info"><div class="service-name">Foot & Lower Leg Massage</div><div class="service-detail"><span class="duration">20min</span><span class="price">R150</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://media.post.rvohealth.io/wp-content/uploads/2019/07/Hand_Massage_1200x628-facebook.jpg" alt="hand lower arm" loading="lazy"><div class="service-info"><div class="service-name">Hand & Lower Arm Massage</div><div class="service-detail"><span class="duration">20min</span><span class="price">R150</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvlR57cYOGdWQeb81h1JztExMemwULPAvqiw&s" alt="indian head" loading="lazy"><div class="service-info"><div class="service-name">Indian Head Massage</div><div class="service-detail"><span class="duration">30min</span><span class="price">R250</span></div></div></div>
+  </div>
+
+  <!-- TINTING & FACIALS -->
+  <div class="service-category"><i class="fas fa-eye"></i> Tinting & Facials</div>
+  <div class="service-grid">
+    <div class="service-card"><img class="service-img" src="https://www.divinethreading.com/wp-content/uploads/2024/11/eyelash-tinting.jpg" alt="lash tint" loading="lazy"><div class="service-info"><div class="service-name">Lash Tint</div><div class="service-detail"><span class="duration">10min</span><span class="price">R100</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh2skW_2vHwOg_9sfH6hj5YvoIOHzxWPf0lg&s" alt="brow tint" loading="lazy"><div class="service-info"><div class="service-name">Brow Tint</div><div class="service-detail"><span class="duration">10min</span><span class="price">R100</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://turnbeautiful.co.uk/wp-content/uploads/2014/04/dermalogica-facial1.jpg" alt="pro skin 60" loading="lazy"><div class="service-info"><div class="service-name">Pro Skin 60 Facial</div><div class="service-detail"><span class="duration">60min</span><span class="price">R600</span></div></div></div>
+    <div class="service-card"><img class="service-img" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=2670&auto=format&fit=crop" alt="pro skin 30" loading="lazy"><div class="service-info"><div class="service-name">Pro Skin 30 Facial</div><div class="service-detail"><span class="duration">30min</span><span class="price">R400</span></div></div></div>
+  </div>
+</section>
+
+<!-- MAP SECTION -->
+<section class="map-section" id="map-section">
+  <div class="map-container">
+    <h2 class="map-title">Find us</h2>
+    <div class="map-sub">Ninapark, Pretoria North</div>
+    <iframe class="map-frame" 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57323.35439804527!2d28.13219162944336!3d-25.669754371440383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ebfd996b8c0a94d%3A0x8b9b5d6b7b3f1a2e!2sNinapark%2C%20Pretoria%20North%2C%200182%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1700000000000!5m2!1sen!2sza"
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    <div class="map-note"><i class="fa-regular fa-building"></i> Easy parking · follow the map</div>
+  </div>
+</section>
+
+<!-- CONTACT BAR -->
+<div class="contact-bar" id="contact-bar">
+  <i class="fa-brands fa-whatsapp" style="color:#1f5e3a;"></i> Call or WhatsApp: <a href="https://wa.me/27660193620" target="_blank">066 019 3620</a>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/27660193620" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- FOOTER -->
+<footer>
+  <div>© 2026 EDEN’S TOUCH — Ninapark, Pretoria North</div>
+  <div class="credit-link">
+    <p>Visit <a href="https://localbusinesswebdesigner.github.io/" target="_blank">Local Business Web Designer</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
